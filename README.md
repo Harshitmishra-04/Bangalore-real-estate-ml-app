@@ -33,7 +33,7 @@ client/ → React frontend
 
 Other files:
 
-* Real_Estate_Price_Prediction.ipynb → Model training & EDA
+* model_training.ipynb → Model training & EDA
 * Bengaluru_House_Data.csv → Dataset 
 * .gitignore
 * README.md
